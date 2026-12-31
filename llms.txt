@@ -8,11 +8,11 @@ Current job: Semi-Senior UX Designer at Mercado Libre, since August 2025. Design
 
 Semi-Senior UX Designer, 2025 to today. https://julianaacruz.github.io/#mercado-libre
 
-Mercado Libre is a marketplace in Latin America, and Envíos Extra is its app for independent drivers in several countries. It’s close to a ride-hailing app, with packages instead of passengers, and deliveries depend on it. I design for those drivers: how someone starts delivering, and what makes them stay.
+Envíos Extra is Mercado Libre’s app for independent drivers. I design how they start, and what makes them stay.
 
 ### Who it’s for
 
-Drivers work on their own and choose when to work. They pay for their own fuel, so every trip has to be worth it. And they use the app on the street, between one stop and the next. They do this to earn money, so anything unclear in the app can cost them time or pay.
+People who deliver packages with their own vehicle, in several countries in Latin America. It’s close to a ride-hailing app, with packages instead of passengers. They choose when to work and pay for their own fuel, so every trip has to be worth it. They use the app on the street, between one stop and the next, and anything unclear can cost them time or pay.
 
 ### Where I come in
 
@@ -30,19 +30,19 @@ Registration often needs tax details and information about the vehicle, so it ca
 
 Orders used to be offered one by one. If two were waiting at the same place, both for the same neighbourhood, the driver still got them as separate offers. Other delivery apps already grouped them, and we wanted ours to do it too. I worked on the whole experience of an offer that holds several orders. It makes the options on the screen more valuable: both deliveries are paid, with less time and less distance than two trips. Pick up First home Pick up, same place Second home, close by Pick up both First home
 
-### Storytelling with AI
+### How I use AI every day
 
-I’ve been using generative AI to make tutorials for new drivers. It takes a lot of storytelling, and that’s what I’ve learned the most: how to tell a story quickly, in few words, and with empathy for the person watching.    
+I use four tools, and each one covers a different part of the work. Claude My design partner. I design with it using skills, ask it for feedback, build prototypes and talk decisions through, until the experience, the product and the business goals line up. Gemini My management assistant. It brings together what comes out of meetings with stakeholders and developers: the technical limits, and what depends on other teams. Codex I use it in a similar way to Claude, but mostly for UX writing, which is where I find it strongest. It’s also my go-to for images and video, to explain a whole process and keep characters and stories consistent from one video to the next. Figma The most design-oriented of the four. It’s where I keep the design process in order, collect feedback, adjust screens quickly, and prepare proposals and handoffs. Making tutorials for new drivers with them taught me the most about storytelling: how to tell a story quickly, in few words, and with empathy for the person watching.
 
 ## Aurora AI
 
 UX/UI Designer, 2024–2025. https://julianaacruz.github.io/#aurora
 
-Aurora puts everything a company knows in one place, so its teams can work with AI on top of it. I was the main designer, working directly with the CEO, the product team and the developers.
+Aurora puts everything a company knows in one place, so its teams can work with AI on top of it.
 
 ### Deciding where to go
 
-We ran brainstorming sessions to agree on where the product should head, and used jobs to be done to describe what people were trying to get finished when they opened it.
+I was the main designer, working directly with the CEO, the product team and the developers. We ran brainstorming sessions to agree on where the product should head, and used jobs to be done to describe what people were trying to get finished when they opened it.
 
 ### A product for presentations
 
@@ -64,11 +64,11 @@ UX and UI for more than 10 AI features Handoffs and documentation for a team of 
 
 Two brands from the electrical industry, 2024. https://julianaacruz.github.io/#brands
 
-Confecciones Eléctricas repairs electric motors and has been around for more than 60 years. Tenzy is its brand of transformers. I designed the logo and the brand manual for both.
+Confecciones Eléctricas repairs electric motors. Tenzy is its brand of transformers. I designed the logo and manual of both.
 
 ### The symbol
 
-The Confecciones Eléctricas symbol is a letter C crossed by an electric wave. This is how it went from the first idea to the final drawing.
+Confecciones Eléctricas has been around for more than 60 years. Its new symbol is a letter C crossed by an electric wave. This is how it went from the first idea to the final drawing.
 
 ### How they connect
 
@@ -86,7 +86,7 @@ Each brand has a manual that explains how to use its logo, colours and type. The
 
 Master’s project, 2024. https://julianaacruz.github.io/#disconext
 
-A platform companies offer their employees to build the habit of disconnecting, with clear limits between work and personal time.
+A platform companies offer their employees, to build the habit of disconnecting from work.
 
 ### Work stopped having an end
 
@@ -132,7 +132,7 @@ We tested the prototype with people, and later we used eye tracking to see where
 
 Product designer, 2022–2024. https://julianaacruz.github.io/#alegra
 
-Alegra makes accounting software for businesses. I worked on its point of sale: the screen a shop uses to charge its customers.
+Alegra makes accounting software. I worked on its point of sale: the screen a shop uses to charge customers.
 
 ### Why it’s different
 
@@ -166,7 +166,7 @@ Usability of the purchase summary, the part of the screen people check before ch
 
 Degree project with the FVL hospital, 2022. https://julianaacruz.github.io/#mitrasplante
 
-A digital service that teaches patients about their transplant, before and after surgery. Made for Fundación Valle del Lili, a hospital in Cali.
+A service that teaches kidney patients about their transplant, for Fundación Valle del Lili, a hospital in Cali.
 
 ### Fear came from missing information
 
@@ -200,7 +200,7 @@ Nurses have their own web platform. They assign medication there, follow how eac
 
 Milan, 2024. https://julianaacruz.github.io/#program
 
-A one-year master’s in Milan, taught in English by Politecnico di Milano and Università Cattolica del Sacro Cuore. It brings design and psychology together, with UX research at the centre.
+A one-year master’s in Milan, taught in English. It brings design and psychology together around UX research.
 
 ### UX research
 
@@ -226,7 +226,7 @@ DiscoNext, a platform that helps remote workers stop working at the end of the d
 
 University project, 2021. https://julianaacruz.github.io/#close
 
-During the pandemic, students lost everything that happens around a class. CLOSE brings back the side conversations.
+In the pandemic, students lost everything that happens around a class. CLOSE brings back the side conversations.
 
 ### What we heard
 
@@ -244,17 +244,17 @@ The recording keeps the bookmarks students left while they were listening, next 
 
 University project, 2021. https://julianaacruz.github.io/#tu-futuro
 
-A social innovation challenge. Tu futuro helps young people in juvenile detention in Colombia find a vocation and start training for it before they leave.
+It helps young people in juvenile detention in Colombia find a vocation and start training before they leave.
 
 ### The idea
 
-Many leave as adults with few options to study or work. A vocational test shows them where they could fit, then points them to free courses and builds a CV as they finish each one.
+This was a social innovation challenge. Many leave as adults with few options to study or work. A vocational test shows them where they could fit, then points them to free courses and builds a CV as they finish each one.
 
 ## SpaceX
 
 University project, 2020. https://julianaacruz.github.io/#spacex
 
-A student concept: what if SpaceX sold trips, and you could book one the way you book a flight? It isn’t connected to the company.
+What if SpaceX sold trips you could book like a flight? A student concept, not connected to the company.
 
 ### The idea
 
@@ -270,6 +270,42 @@ My photography. https://julianaacruz.github.io/#birds
 
 I love birdwatching, and I bring a camera. More on Instagram, at @birdingwithjuls.
 
+## About me
+
+Who I am. https://julianaacruz.github.io/#about
+
+### How long have you been designing?
+
+Since 2021. I studied Interactive Media Design in Cali, and then a master’s in User Experience Psychology in Milan. Read my résumé
+
+### What do you care about when you design?
+
+Craft, attention to detail and accessibility. I’ve designed for drivers who use an app on the street, people who sell with a line at the counter and patients waiting for a transplant. Each one needs something very specific, and that’s where I start.
+
+### Where do you live?
+
+In Cali, Colombia. I work from 8 a.m. to 6 p.m. here.
+
+### Which languages do you speak?
+
+Spanish is my first language, and I work in English too. I also speak some Italian and French, and I’m curious about Mandarin. I’ve practised on Duolingo for days in a row. Very proud of this one.
+
+### Do you use AI?
+
+Every day. I use Claude, Gemini, Codex and Figma, and each one covers a different part of the work. See what I use each one for, at the end of my work for Mercado Libre.
+
+### Do you code?
+
+I’m not a developer, but I understand HTML and CSS, and with AI I turn ideas into prototypes people can try. I made this portfolio that way.
+
+### What do you do when you’re not designing?
+
+I go out to look for birds, with a camera. I love nature and photography, and I play chess. See my bird photos
+
+### How can I talk to you?
+
+Pick a day on my calendar, or write to julianaa_cruz@hotmail.com.
+
 ## Résumé
 
 Experience, education and tools. https://julianaacruz.github.io/#resume
@@ -282,16 +318,4 @@ Education Master in User Experience Psychology Politecnico di Milano and Univers
 
 How I made it. https://julianaacruz.github.io/#made
 
-There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code.
-
-### What I did
-
-The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing.
-
-### Code
-
-I’m not a developer, but I understand HTML and CSS, and I wrote small projects in Java and JavaScript at university. With AI models, that’s enough to turn an idea into a prototype people can try, without going through Figma first.
-
-### Some details
-
-It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
+I made this portfolio with Claude There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code. December 2026 HTML, CSS and JavaScript, without libraries Albert Sans and Departure Mono The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing. I’m not a developer, but I understand HTML and CSS, and I wrote small projects in Java and JavaScript at university. With AI models, that’s enough to turn an idea into a prototype people can try, without going through Figma first. It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
