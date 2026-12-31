@@ -1,0 +1,297 @@
+# Juliana Cruz
+
+> Portfolio of Juliana Cruz, a UX and product designer in Cali, Colombia, with a master’s in UX Psychology. User research, prototyping, design systems, accessibility and AI products.
+
+Current job: Semi-Senior UX Designer at Mercado Libre, since August 2025. Designer since 2021. Works in Spanish and English. Email: julianaa_cruz@hotmail.com. Site: https://julianaacruz.github.io/
+
+## Mercado Libre
+
+Semi-Senior UX Designer, 2025 to today. https://julianaacruz.github.io/#mercado-libre
+
+Mercado Libre is a marketplace in Latin America, and Envíos Extra is its app for independent drivers in several countries. It’s close to a ride-hailing app, with packages instead of passengers, and deliveries depend on it. I design for those drivers: how someone starts delivering, and what makes them stay.
+
+### Who it’s for
+
+Drivers work on their own and choose when to work. They pay for their own fuel, so every trip has to be worth it. And they use the app on the street, between one stop and the next. They do this to earn money, so anything unclear in the app can cost them time or pay.
+
+### Where I come in
+
+I run projects on my own, from the first meeting with stakeholders to handoff and QA. The teams are very large, so a good part of the work is finding out who depends on whom, and validating with many teams before anything ships. I also write the specifications, interaction guidelines and accessibility requirements that engineering builds from. This is what a driver goes through. I’ve worked on every step except the payment. Sign up With a vehicle, a licence and papers in order Choose a route Seeing the pay and the time before saying yes Pick up All the packages, at a collection point Deliver Following the route and confirming each stop Get paid Outside my scope
+
+### Meeting expectations
+
+Much of my work is about new drivers. They arrive with an idea of what the job will be like, so it starts with the psychology of design: understanding that expectation and lining the experience up with it. From the outside, nobody knows what’s behind an app like this one, and there’s a whole logistics process. We have to keep it simple without leaving out what people need to know. It’s close to educational design: explaining the job one step at a time, before the first route.
+
+### Signing up
+
+Registration often needs tax details and information about the vehicle, so it can’t be a short form. It has been a process of continuous improvement. The biggest challenge is always lining up what’s good for the driver with what the business needs, above all in acquisition and retention.
+
+### Several orders in one trip
+
+Orders used to be offered one by one. If two were waiting at the same place, both for the same neighbourhood, the driver still got them as separate offers. Other delivery apps already grouped them, and we wanted ours to do it too. I worked on the whole experience of an offer that holds several orders. It makes the options on the screen more valuable: both deliveries are paid, with less time and less distance than two trips. Pick up First home Pick up, same place Second home, close by Pick up both First home
+
+### Storytelling with AI
+
+I’ve been using generative AI to make tutorials for new drivers. It takes a lot of storytelling, and that’s what I’ve learned the most: how to tell a story quickly, in few words, and with empathy for the person watching.    
+
+## Aurora AI
+
+UX/UI Designer, 2024–2025. https://julianaacruz.github.io/#aurora
+
+Aurora puts everything a company knows in one place, so its teams can work with AI on top of it. I was the main designer, working directly with the CEO, the product team and the developers.
+
+### Deciding where to go
+
+We ran brainstorming sessions to agree on where the product should head, and used jobs to be done to describe what people were trying to get finished when they opened it.
+
+### A product for presentations
+
+From there we planned a new product: presentations made with AI. We also had to define how it would live next to everything Aurora already had.
+
+### Templates with a high bar
+
+We designed presentation templates so the result would be pixel perfect every time, and so each deck could draw on what the company already knows.
+
+### The landing page
+
+I designed a landing page that explains the workspace: shared company knowledge, team spaces and an assistant that uses both.
+
+### Getting it built
+
+UX and UI for more than 10 AI features Handoffs and documentation for a team of 8+ developers A design system I maintained and extended
+
+## Freelance branding
+
+Two brands from the electrical industry, 2024. https://julianaacruz.github.io/#brands
+
+Confecciones Eléctricas repairs electric motors and has been around for more than 60 years. Tenzy is its brand of transformers. I designed the logo and the brand manual for both.
+
+### The symbol
+
+The Confecciones Eléctricas symbol is a letter C crossed by an electric wave. This is how it went from the first idea to the final drawing.
+
+### How they connect
+
+Each brand has its own name, colours and symbol. When Tenzy needs to show where it comes from, it signs as a brand of Confecciones Eléctricas.
+
+### On the product
+
+Tenzy had to work on very different things, from a transformer to a cardboard box printed in a single ink.
+
+### The manuals
+
+Each brand has a manual that explains how to use its logo, colours and type. These are the main colours and typefaces. Confecciones Eléctricas Sora and Public Sans #BC1415 #D62728 #E96100 #F77F00 #2C3345 Tenzy DM Sans
+
+## DiscoNext
+
+Master’s project, 2024. https://julianaacruz.github.io/#disconext
+
+A platform companies offer their employees to build the habit of disconnecting, with clear limits between work and personal time.
+
+### Work stopped having an end
+
+When you work from home, nothing tells you the day is over. The laptop stays on the table and the messages keep coming. We wanted to understand what that does to people who have just started their careers, and what their companies could do about it.
+
+### A day in her life
+
+This is what the interviews sounded like, told as a single day. Go through it hour by hour. Let’s check my emails, to see how the day is going to go. This meeting could have been an email. I have better things to do. My boss just asked me for a meeting. I’ll eat when I have time. I’ll stay just until I finish this… Oh no! It’s already 8 p.m. I don’t feel like going out. Maybe I could just finish this work thing, so tomorrow will be better. The photos are stock photos.
+
+### What we heard
+
+Our hypothesis was that younger generations are less satisfied with their work-life balance than others. We ran 16 interviews and journaling sessions with young professionals, and one feeling kept coming back: life going by without them noticing.
+
+### Who we designed for
+
+We called her the Perfectionist Prisoner. She’s 25, works remotely in tech and gives more than anyone asks for. She knows she should rest. She just feels guilty when she does. I wish I could walk my dog while really listening to music, instead of constantly thinking about my code. Attention to detail Careless Meticulous Wellbeing awareness Clueless Self-aware Work commitment Bare minimum Overachiever Career approach Unbothered Anxious Ideal balance Relaxed Productive
+
+### The question
+
+We couldn’t solve this only from the employee’s side. If the company expects people to be always available, an app won’t change much. So we asked two things. help employees learn how to disconnect, and why it’s good for them? help employers understand what their people need? Then we looked at what already existed: Sunsama for tasks, Habitify for habits and Headspace for mindfulness.
+
+### Four problems, four features
+
+Each thing we heard in the research has its answer in the product. Pick a problem. People couldn’t set the limits they needed, or say them out loud. Two clear parts of the day. Switching to Chill mode changes the lights and the music, and turns work notifications off. They felt unproductive all day, at work and at home. The day is planned around the energy the person has. They always see how many tasks are left and about how long they’ll take. They didn’t know when to stop working, or how. When energy is low, the app says so and suggests something to switch off with, like yoga. Repeating it builds the habit. They didn’t want to be valued only for the hours they put in.
+
+### Putting the pieces in order
+
+Before drawing screens, the four of us agreed on what lived in the app and what lived in the computer plug-in.
+
+### Two modes
+
+Work mode shows your energy and today’s plan. Chill mode puts the tasks away and suggests a ritual to switch off. The room changes too: lights, sound and temperature.
+
+### Beyond the phone
+
+It also works as a plug-in on the computer, as an app on the watch and in the room itself.
+
+### What testing changed
+
+We tested the prototype with people, and later we used eye tracking to see where they looked. Compare the three. Is planning for today? People saw a list called Planning and couldn’t tell which day it was for. Now it’s clear! We renamed it Today’s plan, made the title stand out and stacked the tasks, so only the current one asks for attention. In the second version, that title is where people look the most. After it come their energy and the task in progress.
+
+## Alegra
+
+Product designer, 2022–2024. https://julianaacruz.github.io/#alegra
+
+Alegra makes accounting software for businesses. I worked on its point of sale: the screen a shop uses to charge its customers.
+
+### Why it’s different
+
+This is software for businesses, used at a counter, by touch, all day long and usually with someone waiting. I had to design for those conditions, which are very different from the ones of a consumer app.
+
+### What we learned from people
+
+We did a lot of research. I supported usability tests and user research with more than 20 people, and we used their feedback to improve version after version.
+
+### What real shops are like
+
+The context people worked in shaped a lot of the design. The point of sale could be a tablet, or a computer with a small display. It had to work well on all of them. Shops had more things on the counter, like a scale to weigh rice, and they had to be able to connect them. In Latin America the connection can fail at any time. The sale had to go on, and nothing could be lost.
+
+### When the internet goes
+
+If an invoice was left pending, because of the internet or a server, the person had to know. We leaned on the usability heuristics for this, above all on always showing what’s going on. Try it: weigh some rice, turn the internet off and charge a few customers. On the scale Rice, 
+
+### A design system for the counter
+
+I was the main designer of the point of sale, so it was my job to update all of it to the design system that Alegra’s design system team had built. Selling at a counter has other needs, so I also created components that only the point of sale uses.
+
+### Finding every invoice
+
+The experience doesn’t end when the sale does. We thought about the whole ecosystem: one place where people could find all the invoices in their name. The way in would be a QR code at the point of sale, like a sticker on the side the customer sees.
+
+### What I worked on
+
+Usability of the purchase summary, the part of the screen people check before charging Interactions that work by touch Micro-interactions New features, adapted for more than 8 countries
+
+## MiTrasplante
+
+Degree project with the FVL hospital, 2022. https://julianaacruz.github.io/#mitrasplante
+
+A digital service that teaches patients about their transplant, before and after surgery. Made for Fundación Valle del Lili, a hospital in Cali.
+
+### Fear came from missing information
+
+People waiting for a transplant were afraid of things that weren’t true, and that fear could keep them from the best option for their health. These are some of the questions they had. What if my donor was a bad person? Is this organ trafficking? Do some patients get preference?
+
+### How we studied it
+
+We searched the scientific literature, observed the place where care happens, and interviewed doctors and transplant patients. The paper we published comes from that research. Literature review Benchmark UX research Patient journey Interaction model Wireframes UI design
+
+### The whole journey, on one map
+
+We mapped everything from the first tests to the months after surgery: what happens, how the hospital explains it, how the patient feels and which questions stay open. That showed us where information was missing. improve the conditions that help patients follow their treatment?
+
+### One service, three moments
+
+What a patient needs to know changes completely with time, so the service changes with it. Short lessons explain each step, starting with the protocol. A chatbot answers questions in the app and on WhatsApp, which people already use. A donor can appear at any time. The app sends the person to the hospital, says what not to do and gives a checklist of what to bring. Treatment lasts for the rest of their life. The app reminds them of each medication, and helps them record blood pressure, weight and urine volume and see if a value is normal.
+
+### A body you can look at
+
+Kidneys are hard to picture, so an illustrated body shows where things are and what changed. When a value is off, the character reacts too. It gives people a quick idea before they read the number.
+
+### Reminders that follow the treatment
+
+Medication changes after many appointments, so the list updates when that happens. Everything for the day in one list, in order: medication, measurements and appointments Each dose says how to take it You can see what’s done and at what time
+
+### The other side: the care team
+
+Nurses have their own web platform. They assign medication there, follow how each patient is doing, and write the short lessons that patients read.
+
+## UX Psychology Master
+
+Milan, 2024. https://julianaacruz.github.io/#program
+
+A one-year master’s in Milan, taught in English by Politecnico di Milano and Università Cattolica del Sacro Cuore. It brings design and psychology together, with UX research at the centre.
+
+### UX research
+
+This was the biggest part of the program: learning to work as a UX researcher. We spent a lot of it on interviews, and also covered research methods and how to evaluate a design with people. So I’m trained in research as well as in design.
+
+### Conversational design
+
+How to design for products you talk to. It has become much more relevant now that so many of them run on AI.
+
+### Service design
+
+Looking past the screen, at everything a person goes through to get something done.
+
+### People from the industry
+
+We had talks by speakers from Microsoft, Vodafone, Il Prisma and other design studios. Microsoft Vodafone 
+
+### What I made there
+
+DiscoNext, a platform that helps remote workers stop working at the end of the day. It started with 16 interviews and journaling sessions.
+
+## CLOSE
+
+University project, 2021. https://julianaacruz.github.io/#close
+
+During the pandemic, students lost everything that happens around a class. CLOSE brings back the side conversations.
+
+### What we heard
+
+Online classes were mostly listening, so people got bored and distracted. When class ended, people were too tired of the screen to stay and talk.
+
+### What we made
+
+Private voice and video channels that run during class, notes taken together, and bookmarks that stay on the recording. The project is in Spanish.
+
+### After class
+
+The recording keeps the bookmarks students left while they were listening, next to the notes everyone wrote. To review a topic, you go straight to that minute.
+
+## Tu futuro
+
+University project, 2021. https://julianaacruz.github.io/#tu-futuro
+
+A social innovation challenge. Tu futuro helps young people in juvenile detention in Colombia find a vocation and start training for it before they leave.
+
+### The idea
+
+Many leave as adults with few options to study or work. A vocational test shows them where they could fit, then points them to free courses and builds a CV as they finish each one.
+
+## SpaceX
+
+University project, 2020. https://julianaacruz.github.io/#spacex
+
+A student concept: what if SpaceX sold trips, and you could book one the way you book a flight? It isn’t connected to the company.
+
+### The idea
+
+Three trips: anywhere on Earth, the Moon and Mars. The app shows what each one includes, how long it takes and what it costs.
+
+### The flow
+
+You sign up with the details of a virtual passport, choose a trip, add passengers from your contacts and pay.
+
+## Bird photos
+
+My photography. https://julianaacruz.github.io/#birds
+
+I love birdwatching, and I bring a camera. More on Instagram, at @birdingwithjuls.
+
+## Résumé
+
+Experience, education and tools. https://julianaacruz.github.io/#resume
+
+August 2025 to today UX designer, semi-senior Mercado Libre End-to-end projects for the logistics apps: scope, design, specifications, handoff and QA. October 2024 to July 2025 UX/UI designer 500 Designs, for Aurora AI Main designer. More than 10 AI features, handoffs for 8+ developers, design system and landing page. January to September 2024 Visual designer Freelance Visual identity and brand manuals for two brands. A design system with more than 20 components and patterns. June 2022 to January 2024 Product designer, junior Alegra New features and improvements for the point of sale, in more than 8 countries. Started as an intern. August 2021 to June 2022 UX/UI design assistant UXLab, Universidad Icesi Interactive material for classes of more than 200 students. Research, wireframes and interface concepts for a sales app.
+
+Education Master in User Experience Psychology Politecnico di Milano and Università Cattolica del Sacro Cuore. Strong focus on UX research. Bachelor in Interactive Media Design Universidad Icesi, Cali Bachelor in Industrial Design Universidad Icesi, Cali Languages Spanish, native English, advanced (C1) Italian, basic (A2) French, basic (A1) Tools and methods Figma, Claude, Codex, Gemini, Adobe Creative Suite, Procreate, Cursor, HTML and CSS. Prototyping, user testing, interviews and surveys. Scrum Foundation certificate. I also build working prototypes with AI models, in HTML and CSS.
+
+## About this portfolio
+
+How I made it. https://julianaacruz.github.io/#made
+
+There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code.
+
+### What I did
+
+The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing.
+
+### Code
+
+I’m not a developer, but I understand HTML and CSS, and I wrote small projects in Java and JavaScript at university. With AI models, that’s enough to turn an idea into a prototype people can try, without going through Figma first.
+
+### Some details
+
+It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
