@@ -40,21 +40,29 @@ UX/UI Designer, 2024–2025. https://julianaacruz.github.io/#aurora
 
 Aurora puts everything a company knows in one place, so its teams can work with AI on top of it.
 
-### Deciding where to go
+### A startup, day by day
 
-I was the main designer, working directly with the CEO, the product team and the developers. We ran brainstorming sessions to agree on where the product should head, and used jobs to be done to describe what people were trying to get finished when they opened it.
+I worked side by side with the CEO, the product team and the developers. We met every day to move the project forward. In brainstorming sessions we agreed on where the product should head, and we used jobs to be done to describe what people were trying to get finished when they opened it.
 
-### A product for presentations
+### Two products
 
-From there we planned a new product: presentations made with AI. We also had to define how it would live next to everything Aurora already had.
+I designed for both of them, and we had to define how they would live next to each other. The workspace. Everything the company knows lives there, and teams can automate their work with it. I designed its landing page and drew the illustrations. A new product we planned from scratch: decks made with AI, which start from what the company already knows. I designed the product and its templates.
+
+### The landing page of Hi Aurora
+
+The page explains the workspace idea by idea: shared company knowledge, spaces for each team and an assistant that uses both.
+
+### Drawing the ideas
+
+I also drew the illustrations, which became part of the first look of the brand. Each idea of the landing page has its own. Unify teams, eliminate silos Centralize knowledge From concept to completion Consistent and repeatable Effortless AI adoption
+
+### A presentation in four steps
+
+Say what it’s about In a sentence, with files from the computer, Google Drive or Notion. Check the outline It comes in chapters, and it can be changed before anything is designed. Bring the brand The colours and typefaces come from the website of the company. Get the slides All of them in the same style, with the content of the outline.
 
 ### Templates with a high bar
 
 We designed presentation templates so the result would be pixel perfect every time, and so each deck could draw on what the company already knows.
-
-### The landing page
-
-I designed a landing page that explains the workspace: shared company knowledge, team spaces and an assistant that uses both.
 
 ### Getting it built
 
@@ -64,23 +72,39 @@ UX and UI for more than 10 AI features Handoffs and documentation for a team of 
 
 Two brands from the electrical industry, 2024. https://julianaacruz.github.io/#brands
 
-Confecciones Eléctricas repairs electric motors. Tenzy is its brand of transformers. I designed the logo and manual of both.
+An old family company wanted to start selling transformers, so a second brand was born from the first one.
 
-### The symbol
+### How one led to the other
 
-Confecciones Eléctricas has been around for more than 60 years. Its new symbol is a letter C crossed by an electric wave. This is how it went from the first idea to the final drawing.
+Confecciones Eléctricas is a family company that repairs electric motors. It has more than 60 years of history and it’s well known in Cali. When it decided to start selling transformers, it made sense to give them a brand of their own. That one is Tenzy.
 
-### How they connect
+### Confecciones Eléctricas: a symbol for a known name
 
-Each brand has its own name, colours and symbol. When Tenzy needs to show where it comes from, it signs as a brand of Confecciones Eléctricas.
+The company already had a name that people trusted. What it needed was a symbol: a letter C crossed by an electric wave. This is how it went from the first idea to the final drawing.
+
+### Red to orange
+
+The gradient is the main colour and takes up most of the space. Dark blue, grey and black go with it. Sora Titles Public Sans Everything else
+
+### Tenzy: finding a name
+
+Here we started from nothing, so the first thing was the name. We went through several rounds, looking for one that said what the brand wanted to be: modern and easy to remember.
+
+### From the insulators to the symbol
+
+It comes from the insulators, the ribbed pieces on top of a transformer. The symbol keeps their stacked discs, and the colours of the brand do the rest.
+
+### Dark blue, then red
+
+The colour also took several rounds, because it had to feel quite modern. Dark blue is the base of everything, and red is the accent, so it’s used less. DM Sans For everything, from a business card to a billboard 
 
 ### On the product
 
 Tenzy had to work on very different things, from a transformer to a cardboard box printed in a single ink.
 
-### The manuals
+### How they connect
 
-Each brand has a manual that explains how to use its logo, colours and type. These are the main colours and typefaces. Confecciones Eléctricas Sora and Public Sans #BC1415 #D62728 #E96100 #F77F00 #2C3345 Tenzy DM Sans
+Each brand has its own name, colours and symbol. When Tenzy needs to show where it comes from, it signs as a brand of Confecciones Eléctricas.
 
 ## DiscoNext
 
@@ -156,7 +180,7 @@ I was the main designer of the point of sale, so it was my job to update all of 
 
 ### Finding every invoice
 
-The experience doesn’t end when the sale does. We thought about the whole ecosystem: one place where people could find all the invoices in their name. The way in would be a QR code at the point of sale, like a sticker on the side the customer sees.
+The experience doesn’t end when the sale does. We thought about the whole ecosystem: one place where people could find all the invoices in their name. The way in, at the counter A QR code on the side the customer sees, like a sticker. In this mockup it says “Check and pay your invoices”, for the Dominican Republic.
 
 ### What I worked on
 
@@ -170,7 +194,7 @@ A service that teaches kidney patients about their transplant, for Fundación Va
 
 ### Fear came from missing information
 
-People waiting for a transplant were afraid of things that weren’t true, and that fear could keep them from the best option for their health. These are some of the questions they had. What if my donor was a bad person? Is this organ trafficking? Do some patients get preference?
+People waiting for a transplant were afraid of things that weren’t true, and that fear could keep them from the best option for their health. Some of their questions “What if my donor was a bad person?” “Is this organ trafficking?” “Do some patients get preference?”
 
 ### How we studied it
 
@@ -200,7 +224,7 @@ Nurses have their own web platform. They assign medication there, follow how eac
 
 Milan, 2024. https://julianaacruz.github.io/#program
 
-A one-year master’s in Milan, taught in English. It brings design and psychology together around UX research.
+One year in Milan, taught in English. It brings design and psychology together around UX research.
 
 ### UX research
 
@@ -230,15 +254,31 @@ In the pandemic, students lost everything that happens around a class. CLOSE bri
 
 ### What we heard
 
-Online classes were mostly listening, so people got bored and distracted. When class ended, people were too tired of the screen to stay and talk.
+We interviewed six students between 20 and 22 who had done two semesters online. Classes were mostly listening to the teacher, so people got bored and distracted. When class ended, they were too tired of the screen to stay and talk to their friends.
 
-### What we made
+### From the flow to the screens
 
-Private voice and video channels that run during class, notes taken together, and bookmarks that stay on the recording. The project is in Spanish.
+First we set out everything a student could do, from signing in to opening a channel in the middle of a class. The wireframes came from that flow.
+
+### Talking during class
+
+Side conversations have two ways of happening, and both are a click away from the class. Channels Voice and video channels stay open while the class goes on. You’re with the people closest to you, in private, without leaving the room. Private chats For everything else: sending a book, sharing notes or just commenting on the class.
+
+### Notes that everyone writes
+
+Students take notes together while the teacher talks, instead of each one writing the same thing. The class log Every note keeps the minute it was written. A bookmark marks an important moment, and it also shows up on the recording.
 
 ### After class
 
-The recording keeps the bookmarks students left while they were listening, next to the notes everyone wrote. To review a topic, you go straight to that minute.
+The recording keeps the bookmarks, next to the notes of the day. To review a topic, you pick the date and go straight to that minute.
+
+### Everything in one place
+
+The dashboard has all the courses, with the way into the class that’s on now, the recordings and the chats. The channels are still there after class, to work on an assignment together.
+
+### A small design system
+
+We defined the brand and the main components. Type, colour and components Mulish for titles and Barlow for text. An orange to pink gradient over a dark background, and the states of buttons and inputs.
 
 ## Tu futuro
 
@@ -246,9 +286,29 @@ University project, 2021. https://julianaacruz.github.io/#tu-futuro
 
 It helps young people in juvenile detention in Colombia find a vocation and start training before they leave.
 
-### The idea
+### Where it started
 
-This was a social innovation challenge. Many leave as adults with few options to study or work. A vocational test shows them where they could fit, then points them to free courses and builds a CV as they finish each one.
+Prisons in Colombia were overcrowded, and we wanted to understand why. We went through articles, news and official studies, and built a problem tree with three main causes. Prisons lacked space and staff. The policies were more about punishing than preventing. It wasn’t something society paid attention to.
+
+### What we decided
+
+The process that should prepare people to go back to society wasn’t working well, and that’s related to people ending up in prison again. So we focused on the youngest, to prevent it. Many leave as adults, with few options to study or work.
+
+### It starts with a test
+
+A vocational test of 60 questions, based on the one by psychologist John L. Holland, relates personality to possible jobs. It shows each person where they could fit.
+
+### Then, free courses
+
+The result points to free courses at SENA, Colombia’s public training service, and other institutions. The platform explains each one and how to enrol.
+
+### A CV that grows with them
+
+They build a CV from zero, with no experience required. Each course they finish goes on it, so they leave with a profile they can use to look for work.
+
+### Help from outside
+
+A public page to support it Anyone can help the program from there, choosing how much to give.
 
 ## SpaceX
 
@@ -258,11 +318,41 @@ What if SpaceX sold trips you could book like a flight? A student concept, not c
 
 ### The idea
 
-Three trips: anywhere on Earth, the Moon and Mars. The app shows what each one includes, how long it takes and what it costs.
+There are three trips to choose from: to another continent, to the Moon and to Mars. The app shows what each one includes, how long it takes and what it costs.
 
-### The flow
+### Choosing a trip
+
+The three plans are always one tap away, in the menu and on the first screen. Each one opens with its photo, what’s included and the price.
+
+### The whole flow
 
 You sign up with the details of a virtual passport, choose a trip, add passengers from your contacts and pay.
+
+### How it looks
+
+Two blues over white For something cold and a bit luxurious. The dark one is for the main actions, and the light one for small details. The type is SF Pro Text.
+
+## HBO GO
+
+University project, 2020. https://julianaacruz.github.io/#hbo
+
+New type and colour, a web platform, an animated logo and a promo. A student concept, not connected to HBO.
+
+### Two ways of watching
+
+We worked with two people in mind. Camila is 22, likes complicated plots and looks for something unique. Adriana is 47, watches series with her family, and wants it to be quick and easy to use.
+
+### Type and colour
+
+Gotham Bold for titles and Roboto Thin for text, with purples and blues over a background that is almost black.
+
+### The platform
+
+One title at a time takes the whole screen, with what you need to know to decide if you’ll watch it. What you were already watching is right below.
+
+### A promo for TV
+
+This is how the brand could look in an ad. We used fragments of HBO series, which aren’t ours.
 
 ## Bird photos
 
@@ -274,35 +364,23 @@ I love birdwatching, and I bring a camera. More on Instagram, at @birdingwithjul
 
 Who I am. https://julianaacruz.github.io/#about
 
-### How long have you been designing?
+### How did you get into design?
 
-Since 2021. I studied Interactive Media Design in Cali, and then a master’s in User Experience Psychology in Milan. Read my résumé
+I started in industrial design. Then I added a second degree, in interactive media design, and realised that was what I liked. I learned several areas of design there, and UX was the one I fell for. Later I did a master’s in Italy, in User Experience Psychology. I went deeper into UX research and the psychology of design, with a focus on function and on conversational design.
 
-### What do you care about when you design?
+### Where are you based?
 
-Craft, attention to detail and accessibility. I’ve designed for drivers who use an app on the street, people who sell with a line at the counter and patients waiting for a transplant. Each one needs something very specific, and that’s where I start.
-
-### Where do you live?
-
-In Cali, Colombia. I work from 8 a.m. to 6 p.m. here.
+In Cali, Colombia. I’ve also lived in New York and in Milan.
 
 ### Which languages do you speak?
 
-Spanish is my first language, and I work in English too. I also speak some Italian and French, and I’m curious about Mandarin. I’ve practised on Duolingo for days in a row. Very proud of this one.
-
-### Do you use AI?
-
-Every day. I use Claude, Gemini, Codex and Figma, and each one covers a different part of the work. See what I use each one for, at the end of my work for Mercado Libre.
+I’ve worked in Spanish and in English. I understand more Italian and French than I can speak, Italian most of all. I love learning languages. Understanding little bits of a new one feels like magic. In Spanish, when you don’t understand something you say it’s Chinese to you. I’m studying Chinese, so that one is starting to fail me. days in a row on Duolingo
 
 ### Do you code?
 
-I’m not a developer, but I understand HTML and CSS, and with AI I turn ideas into prototypes people can try. I made this portfolio that way.
+I’ve made things with Claude Code and with Codex, and this portfolio with Claude. I learned the basics of HTML, CSS and JavaScript at university. It’s not my strongest side, but AI has made all of it much more accessible. I’ve also given developers feedback looking straight at the code, so it isn’t a foreign language to me.
 
-### What do you do when you’re not designing?
-
-I go out to look for birds, with a camera. I love nature and photography, and I play chess. See my bird photos
-
-### How can I talk to you?
+### How can I get in touch?
 
 Pick a day on my calendar, or write to julianaa_cruz@hotmail.com.
 
@@ -318,4 +396,4 @@ Education Master in User Experience Psychology Politecnico di Milano and Univers
 
 How I made it. https://julianaacruz.github.io/#made
 
-I made this portfolio with Claude There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code. December 2026 HTML, CSS and JavaScript, without libraries Albert Sans and Departure Mono The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing. I’m not a developer, but I understand HTML and CSS, and I wrote small projects in Java and JavaScript at university. With AI models, that’s enough to turn an idea into a prototype people can try, without going through Figma first. It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
+I made this portfolio with Claude There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code. December 2026 HTML, CSS and JavaScript, without libraries Albert Sans, Instrument Sans and Departure Mono The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing. I’m not a developer. I learned the basics of HTML, CSS and JavaScript at university, and I’ve made things with Claude Code and Codex. With AI, that’s enough to turn an idea into a prototype people can try, without going through Figma first. It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
