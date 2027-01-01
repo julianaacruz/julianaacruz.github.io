@@ -44,9 +44,9 @@ Aurora puts everything a company knows in one place, so its teams can work with 
 
 I worked side by side with the CEO, the product team and the developers. We met every day to move the project forward. In brainstorming sessions we agreed on where the product should head, and we used jobs to be done to describe what people were trying to get finished when they opened it.
 
-### Two products
+### From one product to an ecosystem
 
-I designed for both of them, and we had to define how they would live next to each other. The workspace. Everything the company knows lives there, and teams can automate their work with it. I designed its landing page and drew the illustrations. A new product we planned from scratch: decks made with AI, which start from what the company already knows. I designed the product and its templates.
+Hi Aurora came first. It keeps everything a company knows in one place, and teams use it to work with AI and automate their tasks. Then we planned a second product, for one specific job: making presentations. It isn’t one more feature of the workspace. It has its own flow, but it starts from the same knowledge, and that connection is what makes them an ecosystem. The workspace, for everyday work. I designed its landing page and drew the illustrations. It turns an idea into a deck. I designed the product and its templates. Company overview Brand guidelines Audiences We had to decide what each one does on its own, what they share, and how they live next to each other.
 
 ### The landing page of Hi Aurora
 
@@ -54,7 +54,7 @@ The page explains the workspace idea by idea: shared company knowledge, spaces f
 
 ### Drawing the ideas
 
-I also drew the illustrations, which became part of the first look of the brand. Each idea of the landing page has its own. Unify teams, eliminate silos Centralize knowledge From concept to completion Consistent and repeatable Effortless AI adoption
+I also drew the illustrations, which became part of the first look of the brand. Each idea of the landing page has its own, next to the gradients that run through the page. Unify teams, eliminate silos Centralize knowledge From concept to completion Consistent and repeatable Effortless AI adoption
 
 ### A presentation in four steps
 
@@ -374,7 +374,7 @@ In Cali, Colombia. I’ve also lived in New York and in Milan.
 
 ### Which languages do you speak?
 
-I’ve worked in Spanish and in English. I understand more Italian and French than I can speak, Italian most of all. I love learning languages. Understanding little bits of a new one feels like magic. In Spanish, when you don’t understand something you say it’s Chinese to you. I’m studying Chinese, so that one is starting to fail me. days in a row on Duolingo
+I’ve worked in Spanish and in English. I understand more Italian and French than I can speak, Italian most of all. I love learning languages. Understanding little bits of a new one feels like magic. In Spanish, when you don’t understand something you say it’s Chinese to you. I’m studying Chinese, so that one is starting to fail me. I’ve practised on Duolingo for days in a row.
 
 ### Do you code?
 
@@ -382,7 +382,7 @@ I’ve made things with Claude Code and with Codex, and this portfolio with Clau
 
 ### How can I get in touch?
 
-Pick a day on my calendar, or write to julianaa_cruz@hotmail.com.
+Write to me at julianaa_cruz@hotmail.com, or find me on LinkedIn.
 
 ## Résumé
 
@@ -396,4 +396,4 @@ Education Master in User Experience Psychology Politecnico di Milano and Univers
 
 How I made it. https://julianaacruz.github.io/#made
 
-I made this portfolio with Claude There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code. December 2026 HTML, CSS and JavaScript, without libraries Albert Sans, Instrument Sans and Departure Mono The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing. I’m not a developer. I learned the basics of HTML, CSS and JavaScript at university, and I’ve made things with Claude Code and Codex. With AI, that’s enough to turn an idea into a prototype people can try, without going through Figma first. It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
+I made this portfolio with Claude There was no design file. I described what I wanted, tried it in the browser and corrected it, one round after another. Claude wrote the code. December 2026 HTML, CSS and JavaScript, without libraries Albert Sans, Instrument Serif and Departure Mono The idea, the content and every decision: a desktop people already know how to use, what to say about each project and what to leave out. Then I tried it and asked for changes, down to the spacing. I’m not a developer. I learned the basics of HTML, CSS and JavaScript at university, and I’ve made things with Claude Code and Codex. With AI, that’s enough to turn an idea into a prototype people can try, without going through Figma first. It works with a keyboard, and stays still if your device asks for less motion The sounds in the dark version are made in the browser. There are no audio files The birds drawn with characters come from my own photos The pixel bird eats what wood-rails eat: maize, snails, crabs and insects
